@@ -79,9 +79,9 @@ function App() {
               <span className={`px-3 py-1 rounded-full text-sm font-medium ${
                 redisHealthy 
                   ? 'bg-green-500/30 text-green-200 border border-green-400/50' 
-                  : 'bg-green-500/30 text-green-200 border border-green-400/50'
+                  : 'bg-red-500/30 text-red-200 border border-red-400/50'
               }`}>
-                {redisHealthy ? '✓ Connected' : '✓ connected'}
+                {redisHealthy ? '✓ Connected' : '✓ Disconnected'}
               </span>
               <span className="px-3 py-1 bg-blue-500/30 text-white rounded-full text-sm font-medium">
                 TTL: {ttlSeconds}s
